@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Practice</title>
+
+    <script>
+        let members ={
+            member1:{
+                firstName: "John",
+                lastName: "Doe",
+                hobbies: ["Reading", "Traveling", "Swimming"],
+                favoriteFoods: {
+                    breakfast: ["Eggs", "Toast"],
+                    lunch: ["Sandwich", "Salad"],
+                    dinner: ["Steak", "Pasta"]
+                },
+                pets:[
+                    {type: "Dog", name: "Buddy"},
+                    {type: "Cat", name: "Whiskers"}
+                ]
+            },
+            member2:{
+                firstName: "Jane",
+                lastName: "Smith",
+                hobbies: ["Cooking", "Hiking", "Biking"],
+                favoriteFoods: {
+                    breakfast: ["Pancakes", "Fruit"],
+                    lunch: ["Burger", "Fries"],
+                    dinner: ["Pizza", "Sushi"]
+                },
+                pets:[
+                    {type: "Bird", name: "Tweety"},
+                    {type: "Fish", name: "Nemo"}
+                ]
+            },
+            member3:{
+                firstName: "Jim",
+                lastName: "Beam",
+                hobbies: ["Fishing", "Camping", "Golf"],
+                favoriteFoods: {
+                    breakfast: ["Bacon", "Eggs"],
+                    lunch: ["Burger", "Fries"],
+                    dinner: ["Pizza", "Sushi"]
+                },
+                pets:[
+                    {type: "Bird", name: "Tweety"},
+                    {type: "Fish", name: "Nemo"}
+                ]
+            },
+            member4:{
+                firstName: "Jill",
+                lastName: "Valentine",
+                hobbies: ["Reading", "Traveling", "Swimming"],
+                favoriteFoods: {
+                    breakfast: ["Eggs", "Toast"],
+                    lunch: ["Burger", "Fries"],
+                    dinner: ["Pizza", "Sushi"]
+                },
+                pets:[
+                    {type: "Bird", name: "Tweety"},
+                    {type: "Fish", name: "Nemo"}
+                ]
+            },
+            member5:{
+                firstName: "Jane",
+                lastName: "Smith",
+                hobbies: ["Cooking", "Hiking", "Biking"],
+                favoriteFoods: {
+                    breakfast: ["Pancakes", "Fruit"],
+                    lunch: ["Burger", "Fries"],
+                    dinner: ["Pizza", "Sushi"]
+                },
+                pets:[]
+            }
+        }
+    </script>
+
+    <script src="class3-js-practice.js">
+        // console.log("-----------------------------------");
+        // console.log("This is from external JS file");
+        // console.log(externalMembers);
+    </script>    
+</head>
+
+<body>
+    <h1>Javascript Practice</h1>
+
+    <script>
+        console.log(members);
+        console.log(members.member1);
+        console.log(members.member1.firstName);
+        console.log(members.member1.lastName);
+        console.log(members.member1.hobbies);
+        console.log(members.member1.hobbies[0]);
+        console.log(members.member1.hobbies[1]);
+        console.log(members.member1.hobbies[2]);
+        console.log(members.member1.favoriteFoods);
+        console.log(members.member1.favoriteFoods.breakfast);
+        console.log(members.member1.favoriteFoods.lunch);
+        console.log(members.member1.favoriteFoods.dinner);
+        console.log(members.member1.favoriteFoods.breakfast[0]);
+        console.log(members.member1.favoriteFoods.breakfast[1]);
+        console.log(members.member1.favoriteFoods.lunch[0]);
+        console.log(members.member1.favoriteFoods.lunch[1]);
+        console.log(members.member1.favoriteFoods.dinner[0]);
+        console.log(members.member1.favoriteFoods.dinner[1]);
+        console.log(members.member1.pets);
+        console.log(members.member1.pets[0]);
+        console.log(members.member1.pets[0].type);
+        console.log(members.member1.pets[0].name);
+        console.log(members.member1.pets[1]);
+        console.log(members.member1.pets[1].type);
+        console.log(members.member1.pets[1].name);
+        console.log("-----------------------------------");
+        console.log(members.member2);
+        console.log(members.member2.firstName);
+        console.log("-----------------------------------");
+        console.log(members.member3);
+        console.log(members.member4);
+        console.log(members.member5);
+        console.log(members.member3);
+        console.log("-----------------------------------");
+        console.log(members["member1"]);
+        console.log(members["member1"].firstName);
+        console.log(members.member3);
+        console.log(members.member3);
+        console.log("-----------------------------------");
+        console.log(members);
+
+        console.log("-----------------------------------");
+        console.log("This is from external JS file");
+        console.log(externalMembers);
+    </script>
+
+    <!-- <script src="class3-js-practice.js">
+        console.log("-----------------------------------");
+        console.log("This is from external JS file");
+        console.log(externalMembers);
+    </script>      -->
+</body>
+</html>

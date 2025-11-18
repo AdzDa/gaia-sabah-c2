@@ -1,0 +1,156 @@
+<!-- Scenario - You have a team member profile application and need to add functions to extract and display specific information about each member as following:
+
+i. Full Name Display:
+- Create a function to display member full name.
+
+ii. Full Name Vowel Count:
+- Create a function that used to count vowel in member full name.
+
+iii. Food Lover Check:
+- Create a function to check if member is food lover (which has more than favourite food).
+
+iv. Pet Lover Check:
+- Create a function to check whether member is a pet keeper (has more than one pet). -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Practice 2</title>
+
+    <script>
+        // Full name display
+        function displayFullName(firstName, lastName) {
+            return `${firstName} ${lastName}`;
+        }
+
+        // Food lover check
+        const isFoodLover = (favoriteFoods) => {
+            return Boolean(favoriteFoods.length > 1);
+        }
+
+        // Pet lover check
+        const isPetLover = (pets) => {
+            return Boolean(pets.length > 1);
+        }
+
+        // Full name vowel count
+        const vowels = 'aeiouAEIOU';
+        function countVowels(name) {
+            let count = 0;
+
+            for (let i = 0; i < name.length; i++) {
+                if (vowels.includes(name[i])) {
+                    count++;
+                }
+            }
+            
+            return count;
+        }
+
+        // Alternative vowel counting method using regex
+        function countVowelsRegex(name) {
+            const pattern = `[${vowels}]`;
+            const vowelMatches = name.match(new RegExp(pattern, 'g'));
+            return vowelMatches ? vowelMatches.length : 0;
+        }
+
+        // Search function using REGEX
+        function searchMembersByName(searchName) {
+            const regex = new RegExp(searchName, 'gi'); // 'g' = global, 'i' = case-insensitive
+
+            return members.filter(member => {
+                const fullName = displayFullName(member.firstName, member.lastName);
+                return regex.test(fullName);
+            });
+        }
+    </script>
+</head>
+
+<body>
+    <script>
+        const members = [
+            {
+                firstName: "Adzrul",
+                lastName: "Danin",
+                favoriteFoods: ["Pizza", "Sushi", "Ice Cream"],
+                pets: ["Neko"]
+            },
+            {
+                firstName: "John",
+                lastName: "Doe",
+                favoriteFoods: ["Burger"],
+                pets: ["Dog", "Cat"]
+            },
+            {
+                firstName: "Jane",
+                lastName: "Smith",
+                favoriteFoods: ["Salad", "Steak"],
+                pets: []
+            },
+            {
+                firstName: "Adzmah",
+                lastName: "Nasir",
+                favoriteFoods: ["Salad", "Steak"],
+                pets: []
+            }
+        ];
+
+        console.log("Using .forEach():");    
+        // Display full name
+        // const fullName = displayFullName(member.firstName, member.lastName);
+        // console.log(`Full Name: ${fullName}`);
+        members.forEach(member => {
+            const fullName = displayFullName(member.firstName, member.lastName);
+            console.log(`Full Name: ${fullName}`);
+
+        // Food lover check
+        console.log(`Is Food Lover: ${isFoodLover(member.favoriteFoods)}`);
+
+        // Pet lover check
+        console.log(`Is Pet Lover: ${isPetLover(member.pets)}`);
+
+        // Full name vowel count
+        const vowelCount = countVowels(fullName);
+        console.log(`Vowel Count in Full Name: ${vowelCount}`);
+
+        const vowelCountRegex = countVowelsRegex(fullName);
+        console.log(`Vowel Count in Full Name (Regex): ${vowelCountRegex}`);
+
+        console.log("---------")
+        });
+
+        console.log("+++++++++");
+        console.log("Using .map():");    
+
+        members.map(member => {
+            const fullName = displayFullName(member.firstName, member.lastName);
+            console.log(`Full Name: ${fullName}`);
+
+        // Food lover check
+        console.log(`Is Food Lover: ${isFoodLover(member.favoriteFoods)}`);
+
+        // Pet lover check
+        console.log(`Is Pet Lover: ${isPetLover(member.pets)}`);
+
+        // Full name vowel count
+        const vowelCount = countVowels(fullName);
+        console.log(`Vowel Count in Full Name: ${vowelCount}`);
+
+        const vowelCountRegex = countVowelsRegex(fullName);
+        console.log(`Vowel Count in Full Name (Regex): ${vowelCountRegex}`);
+
+        console.log("---------")
+        });
+
+        const searchName = String(prompt("Enter name to search: "));
+        const searchResults = searchMembersByName(searchName);
+        console.log("Search Results: ");
+        searchResults.forEach(member => {
+            const fullName = displayFullName(member.firstName, member.lastName);
+            console.log(`${fullName}`);
+        });
+    </script>    
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript class</title>
+
+    <script>
+        console.log("Hello World");
+
+        console.log(5 + 6);
+        console.log(5 * 6);
+        console.log(5 / 6);
+        console.log(5 - 6);
+        console.log(5 % 6);
+        console.log(5 ** 6); // 5 to the power of 6
+        console.log(5 + 6 * 2); // BODMAS
+        console.log((5 + 6) * 2); // BODMAS
+
+        console.log(5 > 6); // false
+        console.log(5 < 6); // true
+        console.log(5 >= 6); // false
+        console.log(5 <= 6); // true
+        console.log(5 == 6); // false
+        console.log(5 != 6); // true
+        console.log(5 === 6); // false
+        console.log(5 !== 6); // true
+        console.log(5 > 6 && 5 < 6); // false
+        console.log(5 > 6 || 5 < 6); // true
+        console.log(!(5 > 6)); // true
+
+        console.log("5" + 6); // "56"
+        console.log("5" - 6); // -1
+        console.log("5" * 6); // 30
+        console.log("5" / 6); // 0.8333333333333333
+
+        console.log("5" > 6); // false
+        console.log("5" < 6); // true
+        console.log("5" >= 6); // false
+        console.log("5" <= 6); // true
+        console.log("5" == 6); // false
+        console.log("5" != 6); // true
+        console.log("5" === 6); // false
+        console.log("5" !== 6); // true
+        console.log("5" > "6"); // false
+        console.log("5" < "6"); // true
+        console.log("5" >= "6"); // false
+        console.log("5" <= "6"); // true
+        console.log("5" == "6"); // false
+        console.log("5" != "6"); // true
+        console.log("5" === "6"); // false
+        console.log("5" !== "6"); // true      
+
+        console.log(5 + "6"); // "56"
+        console.log(5 - "6"); // -1
+        console.log(5 * "6"); // 30
+        console.log(5 / "6"); // 0.8333333333333333
+        console.log("-----------------------------------");
+
+
+        console.log(5 > "6"); // false
+        console.log(5 < "6"); // true
+        console.log(5 >= "6"); // false
+        console.log(5 <= "6"); // true
+        console.log(5 == "6"); // false
+        console.log(5 != "6"); // true
+        console.log(5 === "6"); // false
+        console.log("-----------------------------------");
+
+        let width = 5; // variable declaration (1st method)
+        let height = 6;
+        console.log("Width = " + width); //1st method
+        console.log("Height = " + height);
+        console.log(width) //2nd method
+        let area = width * height;
+        console.log("Area = " + area);
+        console.log("Area = " + (width * height)); //2nd method
+        console.log(`Area = ${width * height}`); //3rd method - template literals
+        console.log("-----------------------------------");
+        
+        let birthYear, currentYear, age; // variable declaration (2nd method)
+        birthYear = 1999; // variable initialization
+        currentYear = 2025;
+        age = currentYear - birthYear;
+        console.log("Age = " + age);
+        console.log("-----------------------------------");
+
+        // Data Types in JavaScript
+        let name = "John"; // String
+        let age2 = 25; // Number
+        let isStudent = true; // Boolean
+        let address; // Undefined
+        let phone = null; // Null
+        let person = { firstName: "John", lastName: "Doe" }; // Object
+        let colors = ["Red", "Green", "Blue"];    
+        console.log(typeof name);  
+        console.log(typeof age2);  
+        console.log(typeof isStudent); 
+        console.log(typeof address); 
+        console.log(typeof phone); 
+        console.log(typeof person); 
+        console.log(typeof colors); 
+        console.log(Array.isArray(colors));
+        console.log(colors.length);
+        console.log(colors[0]);
+        console.log(colors[1]);
+        console.log(colors[2]);
+
+        console.log("Type of name: " + typeof name);
+        console.log("-----------------------------------");
+
+        const pi = 3.14159; // constant variable
+        let radius = 5;
+        console.log("Radius = " + radius);
+        let circumference = 2 * pi * radius;
+        console.log(`Circumference = ${circumference}`);
+        radius = 10; // re-assigning value to radius
+        console.log("Newly re-assigned Radius = " + radius);
+        let areaOfCircle = pi * radius ** 2;
+        console.log("Area of Circle = " + areaOfCircle);
+        console.log("-----------------------------------");
+
+        const personName = { 
+            firstName: "Jane", 
+            lastName: "Doe" 
+        };
+
+        const personDetails = {
+            person1: {
+                firstName: "John",
+                lastName: "Doe"
+            },
+            person2: {
+                firstName: "Billy",
+                lastName: "Jean"
+            },
+            person3: {
+                firstName: "Jim",
+                lastName: "Beam"
+            }
+        };
+
+        console.log(personName);
+        console.log(personName.firstName);
+        console.log(personName.lastName);
+        
+        console.log(personDetails);
+        console.log(personDetails.person1.firstName);
+        console.log(personDetails.person2.firstName);
+        console.log("-----------------------------------");
+
+        let numArr = [3,6,7,8,9,10,18];
+        let fruitArr = ["Apple", "Banana", "Orange", "Grapes"];
+
+        console.log(numArr);
+        console.log(numArr.length);
+        console.log(numArr[0]);
+        console.log(numArr[1]);
+        console.log(numArr[2]);
+
+        console.log(fruitArr);
+        console.log(fruitArr.length);
+        console.log(fruitArr[0]);
+        console.log(fruitArr[1]);
+        console.log(fruitArr[2]);
+        console.log(fruitArr[-1]);
+
+        fruitArr.push("Mango"); // add element at the end
+        console.log(fruitArr);
+
+        fruitArr[1] = "Durian"; // modify element at index 1
+        console.log(fruitArr);
+        console.log(fruitArr[1]);
+
+        fruitArr.pop(); // remove last element
+        console.log(fruitArr);
+        console.log("-----------------------------------");
+
+        let number1 = 3;
+        let number2 = "3";
+        console.log(number1 == number2); // true
+        console.log(number1 !== number2); // true
+        console.log(number1 === number2); // false
+
+
+        let number3 = 0.3;
+        let number4 = 0.1 + 0.2;
+        let number5 = 0.3;
+        console.log(number3 == number4); // true
+        console.log(number3 !== number4); // false
+        console.log(number3 === number4); // false
+        console.log(number3 === number5); // true
+    </script>
+
+</head>
+<body>
+    <h1>Javascript class</h1>
+</body>
+</html>

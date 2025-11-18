@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Functions</title>
+
+    <script>
+        function printName(){
+            console.log("Hello, Adzrul Danin!");
+        }
+
+        // Function with parameter
+        function dynamicPrintName(name){
+            console.log(`Hello, ${name}!`);
+        }
+
+        // Anonymous function = Function without a name
+        let addition = function(a, b){
+            return a + b;
+        };
+
+        // Arrow function = Shorter syntax for writing functions
+        let arrowAddition = (c, d) => c + d;
+
+        const greeting = "Welcome to JavaScript Functions!";
+        const greet = () => console.log(greeting);
+    </script>
+</head>
+
+<body>
+    <script>
+        printName();
+        console.log("-----");
+        dynamicPrintName("Adzrul Danin");
+        dynamicPrintName("John Doe");
+        dynamicPrintName("Jane Smith");
+
+        // let userName = prompt("Enter your name: ");
+        // dynamicPrintName(userName);
+
+        // Call the anonymous function
+        console.log("-----");
+        console.log(`5 + 3 = ${addition(5, 3)}`);
+        console.log(`10 + 20 = ${addition(10, 20)}`);
+
+        // Call the arrow function
+        console.log("-----");
+        console.log(`7 + 2 = ${arrowAddition(7, 2)}`);
+        console.log(`15 + 25 = ${arrowAddition(15, 25)}`);
+
+        console.log("-----");
+        greet();
+
+        let num = 11;
+        console.log("-----");
+        const isEven = (num % 2 === 0) ? "even" : "odd";
+        console.log(`${num} is ${isEven}.`);
+
+        let numA = 10;
+        console.log("-----");
+        const isEvenA = (numA % 2 === 0) ? 
+            () => console.log(`${numA} is even.`) : 
+            () => console.log(`${numA} is odd.`);
+        isEvenA();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Practice - If Else Statement</title>
+</head>
+
+<body>
+    <script>
+        let age = Number(prompt("Enter your age: "));
+
+        if (age >= 0 && age <= 12) {
+            console.log("Child.");
+        } else if (age > 12 && age <= 19) {
+            console.log("Teenager.");
+        } else if (age > 19 && age <= 64) {
+            console.log("Adult.");
+        } else if (age >= 65) {
+            console.log("Senior");
+        } else {
+            console.log("Invalid age!: Less than 0");
+        }
+    </script>
+</body>
+</html>

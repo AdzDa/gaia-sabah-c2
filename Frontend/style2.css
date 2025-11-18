@@ -1,0 +1,37 @@
+.external-css{
+    color: orange;
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+body{
+    background-color: lime;
+}
+
+p{
+    font-size: 20px;
+    color: black;
+}
+
+#unique-p{
+    font-size: 12px;
+    color: green;
+}
+
+.class-selector{
+    font-size: 30px;
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-weight: bold;
+}
+
+.parent-style{
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+}
+
+.parent-style p{
+    color: red;
+}

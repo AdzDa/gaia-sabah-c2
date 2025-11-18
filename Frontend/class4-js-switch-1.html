@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript - Switch Case</title>
+
+    <script>
+        // Switch case
+        let day = prompt("Enter a day (e.g., 1 for Monday, 2 for Tuesday, etc.): ");
+
+        switch (day) {
+            case '1':
+                console.log("Monday");
+                alert("Monday");
+                break;
+            case '2': // will give Tuesday and Wednesday since no break is used
+                console.log("Tuesday");
+                alert("Tuesday");
+                // break;
+            case '3':
+                console.log("Wednesday");
+                alert("Wednesday");
+                break;
+            case '4':
+                console.log("Thursday");
+                alert("Thursday");
+                break;
+            case '5':
+                console.log("Friday");
+                alert("Friday");
+                break;
+            case '6':
+                // Try without any statement here -> it will continue to the next case (shows Sunday)
+                // console.log("Saturday");
+                // alert("Saturday");
+                // break;
+            case '7':
+                console.log("Sunday");
+                alert("Sunday");
+                break;
+            default:
+                console.log("Invalid day");
+                alert("Invalid day");
+        }
+
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

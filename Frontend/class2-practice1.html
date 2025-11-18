@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card - Adzrul</title>
+
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* height: 100vh; */
+            /* margin: 0; */
+            background-color: #e0e0e0;
+        }
+
+        .main-div{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            /* margin: 20px; */
+            font-size: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            max-width: 50%;
+        }
+
+        .section-title{
+            background-color: yellow;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        div {
+            width: 100%;
+        }
+
+        .skills-list{
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            gap: 10px;
+            padding-left: 10px;
+        }
+
+        .skills-list p{
+            background-color: green;
+            border-radius: 5px;
+            padding: 10px 15px;
+            color: white;
+            margin: 0px;
+        }
+
+        .contact-form{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-form div{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .contact-details{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .contact-details input[type="text"]{
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid grey;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-div" style="border: 2px solid black; padding: 20px; border-radius: 5px;">
+        <div style="display: flex; flex-direction: column; align-items: center;">
+            <h1 style="margin: 0px; color: purple;">Adzrul Danin</h1>
+            <p style="margin: 0px; color: grey;"><i>Trainee - GAMUDA AI Academy</i></p>
+        </div>
+
+        <div style="background-color: rgb(237, 237, 237); padding: 10px; border-radius: 5px;">
+            <p>
+                <i>
+                    I am a trainee at GAMUDA AI Academy. I am learning web development and data science. I am passionate about technology and I love to learn new things.
+                </i>
+            </p>
+        </div>
+
+        <div>
+            <div>
+                <h2 class="section-title">Contact Information</h2>
+                <div style="padding-left: 10px;">
+                    <p><b>Email:</b> adzruldani@gmail.com</p>
+                    <p><b>HP No.:</b> 012-3456789</p>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="section-title" style="color: red;">Technical Skills</h2>
+                <div class="skills-list">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Javascript</p>
+                    <p style="background-color: orangered;">Next.JS</p>
+                    <p>React.JS</p>
+                    <p>Python</p>
+                    <p>Java</p>
+                    <p>Springboot</p>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="section-title">Contact Me</h2>
+
+                <div class="contact-form">
+                    <div class="contact-details">
+                        <p style="font-weight: bold; margin: 0px">Email:</p>
+                        <input type="text"
+                        placeholder="eg: johndoe@gmail.com">
+                    </div>
+
+                    <div class="contact-details">
+                        <p style="font-weight: bold; margin: 0px">HP No.:</p>
+                        <input type="text"
+                        placeholder="eg: 012-3456789">
+                    </div>
+
+                    <div class="contact-details">
+                        <p style="font-weight: bold; margin: 0px;">Remarks:</p>
+                        <input type="text"
+                        style="height: 100px;">
+                    </div>
+
+                    <button style="padding: 10px; 
+                                display: flex; 
+                                justify-content: center; 
+                                align-items: center; 
+                                border-radius: 4px; 
+                                background-color: rgb(70, 70, 154); 
+                                color: white; 
+                                font-weight: bold;">
+                        Submit
+                    </button>
+                </div>
+            </div>            
+        </div>
+</body>
+</html>

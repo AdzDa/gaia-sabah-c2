@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - For Loop</title>
+</head>
+
+<body>
+    <script>
+        let myArray = [4,5,6,10,12];
+        let total = 0;
+        let i;
+
+        // Incremental of 1
+        console.log("Incremental of 1");
+        for (i = 0; i<myArray.length; i++) {
+            total += myArray[i];
+            console.log(`Index: ${i}, Value: ${myArray[i]}, Total: ${total}`);
+        }
+
+        console.log(`Final Total: ${total}`);
+        console.log("-----------------------------------");
+
+        // Incremental of 2
+        console
+        for (i = 0; i<myArray.length; i+=2) {
+            console.log(`Index: ${i}, Value: ${myArray[i]}`);
+        }
+        console.log(`Final Total: ${total}`);
+    </script>    
+</body>
+</html>

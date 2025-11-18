@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript - Function Closure</title>
+
+    <script>
+        //  without closure function
+        let counter = 0; // global variable
+        
+        function add() {
+            counter++;
+            return counter;
+        }
+
+        // with closure function
+        function myCounter(){
+            let count = 0; // private variable
+
+            return function() {
+                count++;
+                return count;
+            }
+        }
+        
+        const addWithClosure = myCounter();
+    </script>
+</head>
+
+<body>
+    <script>
+        // Calling add function multiple times (without closure)
+        add(); 
+        console.log("Counter without closure:", counter);
+
+        add();
+        console.log("Counter without closure:", counter);
+
+        add();
+        console.log("Counter without closure:", counter);
+
+        console.log("Total (Final) Counter without closure:", counter); // Outputs: 3
+
+        console.log("Accessing Counter value: (global variable)", counter); 
+        console.log("-----");
+
+        // Call with closure function
+        console.log("Counter with closure:", addWithClosure()); 
+
+        console.log("Counter with closure:", addWithClosure());
+
+        console.log("Counter with closure:", addWithClosure());
+
+        console.log("Accessing Count value (private variable):", count); // Outputs: 4
+    </script>    
+</body>
+</html>

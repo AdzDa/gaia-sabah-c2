@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Higher Order Functions</title>
+
+    <script>
+        function callBackFunction(){
+            console.log("This is a callback function");
+        }
+
+        function higherOrderFunction(func){
+            console.log("Higher Order Function")
+            func();
+        }
+
+        // Example -----------------------
+        const radius = [3, 1, 2, 4];
+
+        const area1 = function(radius){
+            return Math.PI * radius * radius;
+        }
+        // or
+        const area = (radius) => Math.PI * radius * radius; // logic for area
+
+        const circumference = (radius) => 2 * Math.PI * radius; // logic for circumference
+        const diameter = (radius) => 2 * radius; // logic for diameter
+
+        const calculate = (radius, logic) => {
+            const output = [];
+            for(let i=0; i<radius.length; i++){
+                output.push(logic(radius[i]));
+            }
+            return output;
+        }
+    </script>
+</head>
+
+<body>
+    <script>
+        callBackFunction();
+        console.log("-----");
+        higherOrderFunction(callBackFunction)
+        console.log("-----");
+
+        // Example -----------------------
+        console.log("Area: ", calculate(radius, area));
+        console.log("Circumference: ", calculate(radius, circumference));
+        console.log("Diameter: ", calculate(radius, diameter));
+    </script>    
+</body>
+</html>

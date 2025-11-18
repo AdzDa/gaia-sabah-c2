@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete CSS Tutorial - From Basic to Advanced</title>
+    <link rel="stylesheet" href="style2.css">
+
+    <style>
+        .css-example{
+            background-color: lightgrey;
+            padding: 20px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+
+        .css-example h4{
+            color: black;
+        }
+
+        .blue-text{
+            color: blue;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .attr-demo input[type="text"]{
+            border: 2px solid blue;
+            padding: 15px;
+            margin: 5px;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="css-example">
+        <h4 class="">1. Inline CSS Example (Highest Priority)</h4>
+
+        <p style="color: red; font-size: 18px;">This text uses inline CSS styling : red and 18px</p>
+    </div>
+    
+    <div class="css-example">
+        <h4 class="">2. Internal CSS Example (Medium Priority)</h4>
+
+        <p class="blue-text">This text uses internal CSS styling : blue and 20px</p>
+    </div>
+
+    <div class="css-example">
+        <h4 class="">3. External CSS Example (Lowest Priority)</h4>
+
+        <p class="external-css">This text uses external CSS styling : orange and 25px</p>
+    </div>
+
+    <div class="css-example" style="display: flex; flex-direction: column; gap: 10px;">
+        <h2 align="center">CSS Selectors</h2>
+        <div style="background-color: white; border: 1px solid black; padding: 10px;">
+            <h4 class="">ID Selectors</h4>
+
+            <p id="unique-p">This text uses ID CSS styling : green and 12px</p>
+        </div>
+
+        <div class="class-selector" style="background-color: white; border: 1px solid black; padding: 10px;">
+            <h4 class="">Class Selectors</h4>
+
+            <p>This text uses Class CSS styling : default black and ??px</p>
+        </div>
+
+        <div style="background-color: white; border: 1px solid black; padding: 10px;">
+            <div class="parent-style">
+                <h4>Parent Style by default black</h4>
+                
+                <p>This text uses overwrite the parent-style CSS styling :  and ??px</p>
+            </div>  
+        </div>
+
+        <div style="background-color: white; border: 1px solid black; padding: 10px;">
+            <h4>Attribute Selectors for text input</h4>
+            <input 
+                class="attr-demo"
+                type="text"
+                placeholder="This text uses Attribute Selector CSS styling : border 2px solid blue, padding 15px, margin 5px, border-radius 5px, font-size 16px"
+                style="width: 100%;">
+        </div>
+    </div>
+</body>
+</html>

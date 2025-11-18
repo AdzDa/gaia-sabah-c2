@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript - Asynchronous (API)</title>
+
+    <script>
+        const API_URL = 'https://jsonplaceholder.typicode.com/posts';
+
+        function fetchData(url, callback){
+            fetch(url)
+                .then(response => response.json())
+                .then(data => callback(data))
+                .catch(error => console.error('Error fetching data:', error));
+        }
+
+        fetchData(API_URL, (data) =>{
+            console.log("Data fetched from API:");
+            console.log(data);
+        });
+
+        console.log("This line will be executed immediately (first)");
+    </script>
+</head>
+
+<body>
+    <script>
+        console.log("This line will be executed immediately (second)");
+        console.log('Will be shown third');
+    </script>    
+</body>
+</html>

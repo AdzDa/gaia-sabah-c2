@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+</head>
+
+<body>
+    <script>
+        let xs = [1,2,3,4,5];
+        console.log("Initial xs values: " + xs);
+        console.log('---');
+
+        // pure
+        xs.slice(0,3);
+        console.log("1st Slice: " + xs);
+        console.log(xs.slice(0,3));
+
+        xs.slice(0,3);
+        console.log("2nd Slice: " + xs);
+        console.log(xs.slice(0,3));
+
+        xs.slice(0,3);
+        console.log("3rd Slice: " + xs);
+        console.log(xs.slice(0,3));
+        console.log('---');
+
+        // impure 
+        xs.splice(0,3);
+        console.log("1st Splice: " + xs);
+        console.log(xs.splice(0,3));
+
+        xs.splice(0,3);
+        console.log("2nd Splice: " + xs);
+        console.log(xs.splice(0,3));
+
+        xs.splice(0,3);
+        console.log("3rd Splice: " + xs);
+        console.log(xs.splice(0,3));
+    </script>    
+</body>
+</html>

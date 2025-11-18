@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body bgcolor="lightblue">
+    <h1 align="center">My First Website</h1>
+    <div style="padding-left: 10px; background: #ebc37d;">
+        <p>This is my first website</p>
+        <p>Well <b>not true</b> though</p>
+        <i>This is italic text</i>
+
+        <ul></ul>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+
+        <ol>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+            <li>Item 4</li>
+            <li>Item 5</li>
+        </ol>
+    </div>
+
+    <div style="padding-bottom: 100px; display: flex; flex-direction: column; gap: 10px;">
+        <div style="display: flex; flex-direction: column; gap: 10px; background-color: yellow;">
+            <p>Ampersands: &amp;</p>
+            <big>This is big text</big>
+            <em>This tag is emphasized</em>
+            <strong>This text is strong</strong>
+            <small>This is small text</small>
+            <sub>This is subscript text</sub>
+            <p>Try sentence </p>
+            <sup>This is superscript text</sup>
+            <hr>
+            <p>This is a paragraph</p>
+            <br>
+            <p>This is another paragraph</p>
+            <hr>
+            <p>This is a <a href="https://www.google.com">link</a> to Google</p>
+
+            <div class="align-center justify-content-center" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background-color: lightcoral; padding: 20px;">
+                <p>This is an image (from external link/ source):</p>   
+                <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Trulli" width="500" height="333">
+            </div>
+        </div>
+
+        <div style="background-color: lightgreen;   padding: 20px;">
+            <p>This is a table:</p>
+            <table border="1" style="width:100%; border-color: black; border-collapse: collapse;">
+                <tr>
+                    <th>Firstname</th>
+                    <th>Lastname</th>
+                    <th>Age</th>
+                    <th colspan="2"></th>
+                </tr>
+                <tr>
+                    <td style="padding-left: 10px; padding-right: 10px;">Jill</td>
+                    <td>Smith</td>
+                    <td>50</td>
+                    <td><input type="checkbox"></td>
+                    <td><input type="checkbox"></td>
+                </tr>
+
+                <tr>
+                    <td>Eve</td>
+                    <td>Jackson</td>
+                    <td>94</td>
+                    <td><input type="checkbox"></td>
+                    <td><input type="checkbox"></td>
+                </tr>
+
+                <tr>
+                    <td style="padding-left: 20px; padding-bottom: 10px;">Jackson</td>
+                    <td>William</td>
+                    <td>29</td>
+                    <td><input type="checkbox"></td>
+                    <td><input type="checkbox"></td>
+                </tr>
+
+                <tr style="height: 35px;">
+                    <td colspan="5" rowspan="2"></td>
+                </tr>
+            </table>            
+        </div>
+
+        <div style="background-color: lightyellow; padding: 20px;" class="sample-td">
+            <h2>HTML Table Practice</h2>
+
+            <h3 align="center">Comparison of Models</h3>
+            <table border="1" style="width:100%; border-color: black; border-collapse: collapse;">
+                <tr>
+                    <th>Model</th>
+                    <th>OS</th>
+                    <th>Display</th>
+                    <th>RAM</th>
+                </tr>
+
+                <tr>
+                    <td>Samsung Galaxy S7</td>
+                    <td rowspan="2">Android</td>
+                    <td>5.1"</td>
+                    <td>4 GB</td>
+                </tr>
+
+                <tr>
+                    <td>Sony Experia Z5</td>
+                    <!-- <td>iOS</td> -->
+                    <td>4.6"</td>
+                    <td rowspan="2">2 GB</td>
+                </tr>
+
+                <tr>
+                    <td>Apple iPhone 6s</td>
+                    <td>iOS</td>
+                    <td>4.7"</td>
+                    <!-- <td>6GB</td> -->
+                </tr>
+            </table>
+        </div>
+
+        <div style="padding-bottom: 10px; background-color: lightpink; align-items: center; display: flex; flex-direction: column;">
+            <h3>Image from internal source</h3>
+            <img src="ideahero.png" alt="Sample Image" width="500" height="333">
+        </div>
+
+        <div style="background-color: lightgreen;  padding: 20px;" class="sample-td">
+            <p>This is also a table:</p>
+            <table border="1" style="width:100%; border-color: black; border-collapse: collapse;">
+                <tr>
+                    <th>Firstname</th>
+                    <td class="sample-td-new">Jill</td>
+                    <td>Eve</td>
+                    <td>Jackson</td>
+                </tr>
+                <tr>
+                    <th>Lastname</th>
+                    <td>Jill</td>
+                    <td>Smith</td>
+                    <td>William</td>
+                </tr>
+
+                <tr>
+                    <th>Age</th>
+                    <td>27</td>
+                    <td>50</td>
+                    <td>94</td>
+                </tr>
+            </table>            
+        </div>
+
+    </div>
+</body>
+</html>

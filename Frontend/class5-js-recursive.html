@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Recursion</title>
+
+    <script>
+        let counter = 10;
+
+        const reduceToZero = (val) => {
+            console.log("Counter: ", val);
+            if (val === 0) {
+                console.log("All done!");
+                return; // to stop recursion (or it will go to negative infinity)
+            }
+            reduceToZero(val - 1); // Recursive call
+        }
+    </script>
+</head>
+
+<body>
+    <script>
+        reduceToZero(counter);
+    </script>    
+</body>
+</html>
